@@ -1,6 +1,10 @@
 Changelog
 =========
 
+v1.1.14.0
+---------
+* Updated for WoW Midnight 12.1.7.
+
 v1.1.13.0
 ---------
 * Reworked widgets using standard components.
